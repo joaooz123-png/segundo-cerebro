@@ -1,48 +1,47 @@
 # hackernews — 2026-12-16
 
-## AI attack tools are making margin calls on tech debt
-**Link:** https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
-**Resumo:** <p>Article URL: <a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50914441">https://news.ycombinator.com/item?id=50914441</a></p>
-<p>Points: 28</p>
-<p># Comments: 5</p>
+## You won't find me on LinkedIn anymore
+**Link:** https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore
+**Resumo:** <p>Article URL: <a href="https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore">https://www.shokunin.studio/blog/2026/12/16/you-wont-find-me-on-linkedin-anymore</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923785">https://news.ycombinator.com/item?id=50923785</a></p>
+<p>Points: 38</p>
+<p># Comments: 25</p>
 
 ---
 
-## Way faster lossless compression with LLMs
-**Link:** https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/
-**Resumo:** <p>Article URL: <a href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913660">https://news.ycombinator.com/item?id=50913660</a></p>
-<p>Points: 37</p>
-<p># Comments: 12</p>
+## Anthropic Economic Index Undercurrents
+**Link:** https://www.anthropic.com/research/economic-index-december-2026-report
+**Resumo:** <p>Article URL: <a href="https://www.anthropic.com/research/economic-index-december-2026-report">https://www.anthropic.com/research/economic-index-december-2026-report</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923471">https://news.ycombinator.com/item?id=50923471</a></p>
+<p>Points: 5</p>
+<p># Comments: 2</p>
 
 ---
 
-## We call upon Congress to protect open source and open-weight A.I.
-**Link:** https://openintelligence.foundation/protect-open-models/
-**Resumo:** <p><a href="https://web.archive.org/web/20261216004833/https://openintelligence.foundation/protect-open-models/" rel="nofollow">https://web.archive.org/web/20261216004833/https://openintel...</a></p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913048">https://news.ycombinator.com/item?id=50913048</a></p>
-<p>Points: 448</p>
-<p># Comments: 207</p>
+## SDR32 – A Modern RTL-SDR Alternative
+**Link:** https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative
+**Resumo:** <p>Article URL: <a href="https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative">https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923155">https://news.ycombinator.com/item?id=50923155</a></p>
+<p>Points: 17</p>
+<p># Comments: 8</p>
 
 ---
 
-## Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
-**Link:** https://www.youtube.com/watch?v=1Lka-hNXP74
-**Resumo:** <p>Article URL: <a href="https://www.youtube.com/watch?v=1Lka-hNXP74">https://www.youtube.com/watch?v=1Lka-hNXP74</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50912948">https://news.ycombinator.com/item?id=50912948</a></p>
-<p>Points: 303</p>
-<p># Comments: 54</p>
+## Toronto approves one-year data centre moratorium
+**Link:** https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/
+**Resumo:** <p>Article URL: <a href="https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/">https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50923141">https://news.ycombinator.com/item?id=50923141</a></p>
+<p>Points: 32</p>
+<p># Comments: 18</p>
 
 ---
 
-## Hospital closures cut patient mortality by shifting patients to better hospitals
-**Link:** https://www.aeaweb.org/articles?id=10.1257/aer.20231366
-**Resumo:** <p>Article URL: <a href="https://www.aeaweb.org/articles?id=10.1257/aer.20231366">https://www.aeaweb.org/articles?id=10.1257/aer.20231366</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50912733">https://news.ycombinator.com/item?id=50912733</a></p>
-<p>Points: 61</p>
-<p># Comments: 49</p>
+## LoomNano: Three tiny transformers you can train from scratch
+**Link:** https://github.com/kaicianflone/LoomNano
+**Resumo:** <p>Article URL: <a href="https://github.com/kaicianflone/LoomNano">https://github.com/kaicianflone/LoomNano</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50922922">https://news.ycombinator.com/item?id=50922922</a></p>
+<p>Points: 23</p>
+<p># Comments: 2</p>
 
 ---
 

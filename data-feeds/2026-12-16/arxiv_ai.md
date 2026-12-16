@@ -1,37 +1,37 @@
 # arxiv_ai — 2026-12-16
 
-## Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning
-**Link:** https://arxiv.org/abs/2612.19048
-**Resumo:** arXiv:2612.19048v1 Announce Type: new 
-Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degra
+## An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification
+**Link:** https://arxiv.org/abs/2612.22966
+**Resumo:** arXiv:2612.22966v1 Announce Type: new 
+Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware
 
 ---
 
-## The Last Mile of Model Safety: Targeted Model Repair
-**Link:** https://arxiv.org/abs/2612.19057
-**Resumo:** arXiv:2612.19057v1 Announce Type: new 
-Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline 
+## SkillRefiner: Offline Skill Refinement from Historical Agent Traces
+**Link:** https://arxiv.org/abs/2612.22969
+**Resumo:** arXiv:2612.22969v1 Announce Type: new 
+Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method th
 
 ---
 
-## CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?
-**Link:** https://arxiv.org/abs/2612.19067
-**Resumo:** arXiv:2612.19067v1 Announce Type: new 
-Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans
+## Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act
+**Link:** https://arxiv.org/abs/2612.22981
+**Resumo:** arXiv:2612.22981v1 Announce Type: new 
+Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source gam
 
 ---
 
-## ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure
-**Link:** https://arxiv.org/abs/2612.19157
-**Resumo:** arXiv:2612.19157v1 Announce Type: new 
-Abstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that re
+## Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging
+**Link:** https://arxiv.org/abs/2612.22994
+**Resumo:** arXiv:2612.22994v1 Announce Type: new 
+Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. 
 
 ---
 
-## Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures
-**Link:** https://arxiv.org/abs/2612.19200
-**Resumo:** arXiv:2612.19200v1 Announce Type: new 
-Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at 
+## Chain-of-Thought Reliance does not Guarantee Monitorability
+**Link:** https://arxiv.org/abs/2612.22997
+**Resumo:** arXiv:2612.22997v1 Announce Type: new 
+Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when working on difficult tasks. Simply increasing task difficulty increases a model's reliance on its CoT, which in turn makes the CoT more monitorable because i
 
 ---
 
