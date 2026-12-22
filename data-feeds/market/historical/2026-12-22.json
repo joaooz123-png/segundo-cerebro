@@ -1,42 +1,42 @@
 {
-  "timestamp": "2026-12-22T17:19:43.670987",
+  "timestamp": "2026-12-22T22:39:40.883664",
   "timezone": "America/Sao_Paulo",
   "quotes": {
     "PETR4.SA": {
       "name": "Petrobras",
-      "price": 40.65,
+      "price": 40.8,
       "prev_close": 41.67,
-      "change_pct": -2.45
+      "change_pct": -2.09
     },
     "VALE3.SA": {
       "name": "Vale",
-      "price": 54.5,
+      "price": 54.94,
       "prev_close": 55.7,
-      "change_pct": -2.15
+      "change_pct": -1.36
     },
     "ITUB4.SA": {
       "name": "Itau",
-      "price": 38.57,
+      "price": 38.86,
       "prev_close": 39.23,
-      "change_pct": -1.68
+      "change_pct": -0.94
     },
     "^BVSP": {
       "name": "IBOVESPA",
-      "price": 164696.88,
+      "price": 165944.88,
       "prev_close": 167675.84,
-      "change_pct": -1.78
+      "change_pct": -1.03
     },
     "USDBRL=X": {
       "name": "USD/BRL",
-      "price": 5.67,
+      "price": 5.66,
       "prev_close": 5.64,
-      "change_pct": 0.47
+      "change_pct": 0.31
     },
     "BTC-USD": {
       "name": "Bitcoin",
-      "price": 45097.05,
+      "price": 48330.13,
       "prev_close": 44990.98,
-      "change_pct": 0.24
+      "change_pct": 7.42
     }
   }
 }
