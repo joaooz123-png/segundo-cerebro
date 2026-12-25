@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T22:22:51.481222",
+  "timestamp": "2026-12-25T04:00:01.776253",
   "timezone": "America/Sao_Paulo",
   "quotes": {
     "PETR4.SA": {
@@ -29,14 +29,14 @@
     "USDBRL=X": {
       "name": "USD/BRL",
       "price": 5.64,
-      "prev_close": 5.65,
-      "change_pct": -0.08
+      "prev_close": 5.64,
+      "change_pct": 0.0
     },
     "BTC-USD": {
       "name": "Bitcoin",
-      "price": 49206.8,
-      "prev_close": 47002.86,
-      "change_pct": 4.69
+      "price": 49339.63,
+      "prev_close": 49181.67,
+      "change_pct": 0.32
     }
   }
 }
