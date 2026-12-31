@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T23:08:16.901308",
+  "timestamp": "2026-12-31T04:32:57.009779",
   "timezone": "America/Sao_Paulo",
   "quotes": {
     "PETR4.SA": {
@@ -22,21 +22,21 @@
     },
     "^BVSP": {
       "name": "IBOVESPA",
-      "price": 168104.05,
+      "price": 168104.0,
       "prev_close": 168606.56,
       "change_pct": -0.3
     },
     "USDBRL=X": {
       "name": "USD/BRL",
-      "price": 5.71,
-      "prev_close": 5.67,
-      "change_pct": 0.56
+      "price": 5.72,
+      "prev_close": 5.71,
+      "change_pct": 0.19
     },
     "BTC-USD": {
       "name": "Bitcoin",
-      "price": 49774.71,
-      "prev_close": 48029.26,
-      "change_pct": 3.63
+      "price": 51135.64,
+      "prev_close": 49947.93,
+      "change_pct": 2.38
     }
   }
 }
